@@ -1,0 +1,55 @@
+# Python
+venv/
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Streamlit secrets (Gemini API 키 — st.secrets)
+.streamlit/secrets.toml
+secrets.toml
+!.streamlit/secrets.toml.example
+
+# 레거시 환경 변수 파일 (사용하지 않음, 실수로 커밋 방지)
+.env
+.env.*
+
+# API 키 원본 파일 (로컬 보관용)
+구글 api key*.txt
+*api key*.txt
+*api*key*.txt
+*API*KEY*
+*공유금지*
+*gemini*key*
+
+# GCP / Google Cloud 자격 증명
+credentials.json
+*-credentials.json
+service-account*.json
+*.pem
+*.p12
+
+# Streamlit
+.streamlit/cache/
+
+# OS / 에디터
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Office 임시 파일
+~$*
+*.tmp
+
+# 로그 / 디버그
+*.log
+_cols_debug.txt
